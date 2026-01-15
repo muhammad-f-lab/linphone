@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<linphone-config>
+
+  <ui>
+    <app_name>Dialsyx</app_name>
+    <company_name>Dialsyx</company_name>
+    <description>Enterprise-grade, ultra-low latency global calling.</description>
+
+    <show_server_field>false</show_server_field>
+    <show_transport_field>false</show_transport_field>
+    <show_port_field>false</show_port_field>
+    <show_proxy_field>false</show_proxy_field>
+    <advanced_settings>false</advanced_settings>
+  </ui>
+
+  <sip>
+    <media_encryption>mandatory</media_encryption>
+  </sip>
+
+  <proxy>
+    <reg_proxy>sips:sip.telnyx.com:5061</reg_proxy>
+    <reg_route>sips:sip.telnyx.com:5061</reg_route>
+    <reg_identity>sip:%username%@sip.telnyx.com</reg_identity>
+    <transport>tls</transport>
+    <register>true</register>
+  </proxy>
+
+  <auth_info>
+    <username>%username%</username>
+    <password>%password%</password>
+    <realm>*</realm>
+  </auth_info>
+
+</linphone-config>
